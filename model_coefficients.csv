@@ -1,0 +1,7 @@
+,coefficient,ci_low,ci_high,p_value
+Attendance,0.1988,0.1945,0.203,0.0
+Hours_Studied,0.2948,0.2866,0.303,0.0
+Previous_Scores,0.0489,0.0454,0.0523,0.0
+Tutoring_Sessions,0.4969,0.457,0.5368,0.0
+Physical_Activity,0.1878,0.14,0.2356,0.0
+Sleep_Hours,-0.0014,-0.0349,0.0321,0.9352

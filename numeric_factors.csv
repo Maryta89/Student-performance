@@ -1,0 +1,7 @@
+factor,r,R2,slope,p_value
+Attendance,0.5811,0.3376,0.1958,0.0
+Hours_Studied,0.4455,0.1984,0.2893,0.0
+Previous_Scores,0.1751,0.0307,0.0473,0.0
+Tutoring_Sessions,0.1565,0.0245,0.4949,0.0
+Physical_Activity,0.0278,0.0008,0.105,0.0237
+Sleep_Hours,-0.017,0.0003,-0.0451,0.1665
