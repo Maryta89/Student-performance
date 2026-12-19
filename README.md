@@ -12,9 +12,9 @@ Which factors are related to the exam score of students? An exploratory analysis
 
 These are associations in observational data. They do not show that one factor causes another.
 
-![Correlation of each numeric factor with exam score](figures/student_correlations.png)
-![Hours studied and attendance against exam score](figures/student_hours_attendance.png)
-![Score distribution and group means](figures/student_groups.png)
+![Correlation of each numeric factor with exam score](student_correlations.png)
+![Hours studied and attendance against exam score](student_hours_attendance.png)
+![Score distribution and group means](student_groups.png)
 
 ## Questions
 
