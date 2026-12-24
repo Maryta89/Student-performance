@@ -56,7 +56,8 @@ Tested with Python 3.12, pandas 2.3, NumPy 2.3, SciPy 1.16, statsmodels 0.15, Pl
 - Numeric columns: hours studied, attendance, sleep hours, previous scores, tutoring sessions, physical activity, exam score.
 - Categorical columns: parental involvement, access to resources, motivation level, family income, teacher quality, school type, gender and others.
 - Missing values: 229 rows have a missing value in teacher quality, parental education level or distance from home. All rows are used. In the combined model, missing values form their own category.
-- Source and license: (add the link to the dataset page and its license here)
+- Source: [Student Performance Factors](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors) by Lai Nguyen, Kaggle. License: CC0 (Public Domain).
+- The data is synthetic. The results describe this dataset and not real students.
 
 ## Limitations
 
